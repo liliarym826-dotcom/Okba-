@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Okba Réparation • Froid & Clim Auto</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap');
+    
+    body { font-family: 'Inter', sans-serif; }
+    .title { font-family: 'Playfair Display', serif; }
+
+    .float {
+      animation: float 4s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-18px); }
+    }
+
+    .btn {
+      transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .btn:hover {
+      transform: scale(1.12) translateY(-12px);
+      box-shadow: 0 25px 40px -15px rgb(185 28 28 / 0.7);
+    }
+
+    .glow {
+      box-shadow: 0 0 50px -15px #FACC15;
+    }
+  </style>
+</head>
+<body class="bg-[#111111] text-white min-h-screen flex items-center justify-center py-12 overflow-hidden">
+  <div class="max-w-md w-full mx-auto px-6 relative">
+    
+    <!-- Photo qui flotte -->
+    <div class="flex justify-center mb-8">
+      <div class="relative">
+        <img src="profile.jpeg" alt="Okba Réparation" 
+             class="w-44 h-44 rounded-3xl object-cover border-8 border-[#FACC15] shadow-2xl float">
+        <!-- Badge rouge premium -->
+        <div class="absolute -top-3 -right-3 bg-[#B91C1C] text-[#FACC15] text-xs font-bold px-5 py-1.5 rounded-2xl border-4 border-white shadow-xl">
+          Chez Okba
+        </div>
+      </div>
+    </div>
+
+    <!-- Titre luxe -->
+    <div class="text-center mb-10">
+      <h1 class="title text-6xl font-bold tracking-[-2px] text-[#FACC15]">OKBA</h1>
+      <p class="text-[#FACC15] text-3xl font-semibold -mt-3">RÉPARATION</p>
+      <p class="text-white text-2xl mt-1 tracking-wider">FROID &amp; CLIM AUTO</p>
+      <div class="h-px w-24 bg-gradient-to-r from-transparent via-[#FACC15] to-transparent mx-auto mt-8"></div>
+    </div>
+
+    <!-- Bio courte premium -->
+    <div class="text-center text-gray-300 text-[16px] leading-relaxed mb-16 max-w-[290px] mx-auto">
+      Spécialiste réparation froid industriel<br>
+      et climatisation automobile.<br>
+      <span class="text-[#FACC15] font-medium">Service rapide • À domicile • Qualité pro</span>
+    </div>
+
+    <!-- Boutons téléphones séparés + WhatsApp -->
+    <div class="space-y-6">
+      <!-- Numéro 1 -->
+      <a href="tel:+213540691580" 
+         class="btn group bg-[#B91C1C] hover:bg-[#991B1B] w-full py-7 rounded-3xl flex items-center justify-center gap-6 text-3xl font-bold float glow">
+        <i class="fa-solid fa-phone text-[#FACC15] text-4xl"></i>
+        <span>0540 69 15 80</span>
+      </a>
+
+      <!-- Numéro 2 -->
+      <a href="tel:+213773783515" 
+         class="btn group bg-[#B91C1C] hover:bg-[#991B1B] w-full py-7 rounded-3xl flex items-center justify-center gap-6 text-3xl font-bold float" style="animation-delay: 0.6s;">
+        <i class="fa-solid fa-phone text-[#FACC15] text-4xl"></i>
+        <span>0773 78 35 15</span>
+      </a>
+
+      <!-- WhatsApp -->
+      <a href="https://wa.me/213551774672" target="_blank"
+         class="btn group bg-[#25D366] hover:bg-[#1EBF5E] w-full py-7 rounded-3xl flex items-center justify-center gap-6 text-3xl font-bold float" style="animation-delay: 1.2s;">
+        <i class="fa-brands fa-whatsapp text-5xl"></i>
+        <span>WhatsApp • 0551 77 46 72</span>
+      </a>
+    </div>
+
+    <div class="text-center mt-20 text-[#FACC15]/60 text-xs tracking-[3px] font-medium">
+      OKBA RÉPARATION • ALGER
+    </div>
+  </div>
+</body>
+</html>
